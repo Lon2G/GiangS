@@ -1,0 +1,13 @@
+body {
+    background-image: url("../images/Untitled-4-1200x676-3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+#bg-music {
+    display: none;
+}
